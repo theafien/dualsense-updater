@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DualSense Updater</string>
+    <string name="back">Voltar</string>
+    <string name="controller_illustration">Ilustração do controle</string>
+    <string name="unknown">Não informado</string>
+
+    <!-- Início -->
+    <string name="home_title">Controles</string>
+    <string name="settings">Ajustes</string>
+    <string name="home_empty_title">Conecte seu controle</string>
+    <string name="home_empty_text">Use um cabo USB para atualizar o firmware, ou Bluetooth para ver a bateria e testar os botões.</string>
+    <string name="home_no_usb_host">Este celular não aceita acessórios USB, então não consegue atualizar o controle.</string>
+    <string name="home_interrupted">A última atualização não terminou. Conecte o controle pelo cabo e confira a versão antes de usá-lo.</string>
+    <string name="home_permission_title">Permita o acesso ao controle</string>
+    <string name="home_permission_text">O Android precisa da sua autorização para o app ler o %1$s.</string>
+    <string name="home_permission_button">Permitir acesso</string>
+    <string name="home_unreadable">O %1$s não respondeu. Tire o cabo e conecte de novo.</string>
+    <string name="connect_bluetooth">Conectar por Bluetooth</string>
+    <string name="connection_usb">USB</string>
+    <string name="connection_bluetooth">Bluetooth</string>
+    <string name="battery_percent">%1$d%%</string>
+    <string name="battery_charging">%1$d%%, carregando</string>
+    <string name="battery_full">%1$d%%, carregado</string>
+    <string name="update_available">Atualização disponível</string>
+    <string name="update_versions">Versão %1$s para %2$s</string>
+    <string name="update_firmware">Atualizar firmware</string>
+    <string name="up_to_date">Firmware atualizado</string>
+    <string name="up_to_date_text">Versão %1$s, série %2$s</string>
+    <string name="installed_version_is">Versão %1$s</string>
+    <string name="checking">Procurando atualização</string>
+    <string name="unsupported_series_title">Controle não reconhecido</string>
+    <string name="unsupported_series_text">Este app não tem firmware para esta série e não vai atualizá-la.</string>
+    <string name="check_failed">Não foi possível procurar atualização</string>
+    <string name="try_again">Tentar novamente</string>
+    <string name="controller_info">Informações do controle</string>
+    <string name="test_buttons">Testar botões e analógicos</string>
+
+    <!-- Versão por Bluetooth -->
+    <string name="bt_reading">Lendo a versão</string>
+    <string name="bt_reading_text">Isso leva alguns segundos.</string>
+    <string name="bt_usb_to_update">Para atualizar o firmware, conecte o controle pelo cabo USB.</string>
+    <string name="bt_locked_title">Versão indisponível por Bluetooth</string>
+    <string name="bt_locked_text">O Android bloqueia essa leitura. Veja em Ajustes como liberar pelo Termux.</string>
+    <string name="bt_locked_button">Como liberar pelo Termux</string>
+    <string name="bt_permission_title">Leitura por Bluetooth liberada</string>
+    <string name="bt_permission_text">Falta permitir que o app acesse dispositivos próximos para ler a versão.</string>
+    <string name="bt_failed_title">Não foi possível ler a versão</string>
+    <string name="bt_failed_text">Confira se o app pode acessar dispositivos próximos e se o controle está ligado por Bluetooth.</string>
+
+    <!-- Liberar pelo Termux -->
+    <string name="unlock_title">Liberar leitura por Bluetooth</string>
+    <string name="unlock_intro">O Termux usa a depuração sem fio do próprio celular para reabrir este app com o acesso ao controle liberado. Não precisa de PC nem de root. Por Bluetooth, o app só lê a versão e não grava firmware.</string>
+    <string name="unlock_once">Só na primeira vez</string>
+    <string name="unlock_1_title">Instale o Termux</string>
+    <string name="unlock_1_text">É um terminal para Android. O Termius é outro app e não serve.</string>
+    <string name="unlock_1_button">Abrir a página do Termux</string>
+    <string name="unlock_2_title">Instale o adb no Termux</string>
+    <string name="unlock_2_text">Cole o comando no Termux e confirme se ele perguntar.</string>
+    <string name="unlock_3_title">Ative a depuração sem fio</string>
+    <string name="unlock_3_text">Conecte o celular ao Wi-Fi. Em Sobre o telefone, toque sete vezes no número da versão para mostrar as opções do desenvolvedor. Nelas, ative Depuração sem fio.</string>
+    <string name="unlock_4_title">Faça o pareamento</string>
+    <string name="unlock_4_text">Em Depuração sem fio, toque em Parear dispositivo com código. Deixe a janela aberta, com o Termux em tela dividida. Troque PORTA pelo número depois dos dois-pontos nessa janela e digite o código quando o Termux pedir.</string>
+    <string name="unlock_always">Sempre que quiser ler a versão</string>
+    <string name="unlock_5_title">Conecte o adb</string>
+    <string name="unlock_5_text">Com a Depuração sem fio ativada, troque PORTA pelo número que aparece na tela principal dela. É diferente do número do pareamento e muda de tempos em tempos.</string>
+    <string name="unlock_6_title">Reabra o app liberado</string>
+    <string name="unlock_6_text">Conecte o controle por Bluetooth e rode o comando. O app fecha e abre de novo, já liberado. Se não abrir sozinho, toque no ícone dele.</string>
+    <string name="unlock_notice">A liberação vale só para este app e acaba quando ele é fechado. Ao terminar, desative a Depuração sem fio, porque ela dá acesso amplo ao celular.</string>
+    <string name="copy">Copiar</string>
+    <string name="copied">Comando copiado</string>
+
+    <!-- Firmware indisponível -->
+    <string name="problem_offline">Confira a conexão com a internet.</string>
+    <string name="problem_wifi">Conecte-se ao Wi-Fi ou libere os dados móveis nos ajustes.</string>
+    <string name="problem_server">O servidor não respondeu como esperado. Tente mais tarde.</string>
+    <string name="problem_invalid">O arquivo recebido não passou na verificação e foi descartado.</string>
+
+    <!-- Como conectar -->
+    <string name="how_to_connect">Como conectar</string>
+    <string name="how_usb">Com cabo USB</string>
+    <string name="how_usb_1_title">Ligue o cabo ao celular</string>
+    <string name="how_usb_1_text">Use um cabo USB-C de dados. Alguns cabos só carregam.</string>
+    <string name="how_usb_2_title">Permita o acesso</string>
+    <string name="how_usb_2_text">O Android pergunta se o app pode usar o controle.</string>
+    <string name="how_bt">Por Bluetooth</string>
+    <string name="how_bt_1_title">Desligue o controle</string>
+    <string name="how_bt_1_text">Tire o cabo e confira se as luzes estão apagadas.</string>
+    <string name="how_bt_2_title">Ative o pareamento</string>
+    <string name="how_bt_2_text">Segure Criar e PS até a barra de luz piscar.</string>
+    <string name="how_bt_3_title">Escolha o controle na lista</string>
+    <string name="how_bt_3_text">Abra o Bluetooth do Android e toque no nome dele.</string>
+    <string name="open_bluetooth">Abrir Bluetooth do Android</string>
+
+    <!-- Informações -->
+    <string name="info_model">Modelo</string>
+    <string name="info_connection">Conexão</string>
+    <string name="info_battery">Bateria</string>
+    <string name="info_firmware">Versão instalada</string>
+    <string name="info_latest">Versão mais recente</string>
+    <string name="info_latest_installed">%1$s, já instalada</string>
+    <string name="info_series">Série de software</string>
+    <string name="info_address">Endereço Bluetooth</string>
+    <string name="info_ids">USB (VID / PID)</string>
+    <string name="info_bluetooth_notice">A versão do firmware ainda não foi lida por Bluetooth. A tela inicial mostra o motivo.</string>
+    <string name="info_no_controller">Nenhum controle conectado.</string>
+
+    <!-- Teste -->
+    <string name="test_title">Testar controle</string>
+    <string name="test_text">Aperte os botões e mova os analógicos. O que o controle enviar aparece aqui.</string>
+    <string name="test_left_trigger">Gatilho esquerdo (L2)</string>
+    <string name="test_right_trigger">Gatilho direito (R2)</string>
+    <string name="test_left_stick">Analógico esquerdo</string>
+    <string name="test_right_stick">Analógico direito</string>
+    <string name="test_stick_value">X %1$+.2f  Y %2$+.2f</string>
+    <string name="test_pressed">Botões apertados</string>
+    <string name="test_last">Último botão</string>
+    <string name="none">Nenhum</string>
+
+    <!-- Testes de desenvolvimento, só na versão debug -->
+    <string name="diagnostics_title">Testes de luz e leitura</string>
+    <string name="light_title">Luz por Bluetooth</string>
+    <string name="light_text">Olhe para a luz do controle e toque no botão. O Android deve mostrar vermelho, verde e roxo, 2 segundos cada.</string>
+    <string name="light_button">Testar a luz</string>
+    <string name="light_running">Testando, olhe para a luz</string>
+    <string name="light_needs_bluetooth">Conecte o controle por Bluetooth e tire o cabo USB.</string>
+    <string name="light_unavailable">O Android não oferece a luz deste controle.</string>
+    <string name="light_sent">Cores enviadas. A luz pode ficar apagada até o controle reconectar.</string>
+
+    <!-- Versão pelo canal de dados -->
+    <string name="data_title">Versão pelo canal de dados</string>
+    <string name="data_text">O app pede a versão pelo mesmo canal que muda a luz e escuta por uns 2 segundos. Nada é gravado.</string>
+    <string name="data_button">Tentar ler a versão</string>
+    <string name="data_running">Escutando o controle</string>
+    <string name="data_control">Canal de controle</string>
+    <string name="data_data">Canal de dados</string>
+    <string name="data_request">Pedido</string>
+    <string name="data_received">Reports recebidos</string>
+    <string name="data_sent">Enviado</string>
+    <string name="data_refused">Envio recusado</string>
+    <string name="data_no_reply">Sem resposta</string>
+    <string name="data_failed">Não foi possível falar com o controle. Confira a conexão e tente de novo.</string>
+
+    <!-- Ajustes -->
+    <string name="settings_updates">Atualizações</string>
+    <string name="settings_wifi_only">Baixar firmware só no Wi-Fi</string>
+    <string name="settings_bluetooth">Bluetooth</string>
+    <string name="settings_diagnostics">Só na versão debug</string>
+    <string name="settings_about">Sobre</string>
+    <string name="settings_version">Versão do app</string>
+
+    <!-- Preparar -->
+    <string name="prepare_ready">Tudo pronto para atualizar</string>
+    <string name="prepare_not_ready">Antes de atualizar</string>
+    <string name="prepare_keep_cable">Mantenha o cabo conectado até o fim.</string>
+    <string name="prepare_cable">Cabo USB conectado</string>
+    <string name="prepare_controller_battery">Bateria do controle</string>
+    <string name="prepare_phone_battery">Bateria do celular</string>
+    <string name="prepare_file">Firmware baixado e verificado</string>
+    <string name="prepare_downloading">Baixando</string>
+    <string name="ok">OK</string>
+    <string name="missing">Falta</string>
+    <string name="prepare_warning">Não desconecte o cabo, não desligue o controle e não feche o app durante a atualização.</string>
+    <string name="prepare_start">Iniciar atualização</string>
+    <string name="not_now">Agora não</string>
+    <string name="blocker_not_connected">Conecte o controle pelo cabo USB.</string>
+    <string name="blocker_series">Este controle não tem firmware compatível.</string>
+    <string name="blocker_controller_battery_unknown">O controle ainda não informou a bateria.</string>
+    <string name="blocker_controller_battery">Carregue o controle até 15% ou mais.</string>
+    <string name="blocker_phone_battery">Carregue o celular até 20% ou mais.</string>
+    <string name="blocker_not_newer">O controle já tem a versão mais recente.</string>
+    <string name="blocker_locked">A gravação está bloqueada nesta versão de teste, até o protocolo ser validado em controles reais.</string>
+
+    <!-- Atualização -->
+    <string name="updating_title">Atualizando o controle</string>
+    <string name="stage_prepare">Preparando</string>
+    <string name="stage_start">Enviando a identificação do firmware</string>
+    <string name="stage_write">Gravando o firmware</string>
+    <string name="stage_verify">Verificando o firmware</string>
+    <string name="stage_finalize">Reiniciando o controle</string>
+    <string name="do_not_unplug">Não desconecte o cabo USB.</string>
+    <string name="reconnecting_title">Reiniciando o controle</string>
+    <string name="reconnecting_text">Ele vai desligar e ligar sozinho. Isso faz parte da atualização.</string>
+    <string name="reconnecting_hint">Se ele não voltar, aperte o botão PS com o cabo ainda conectado.</string>
+    <string name="reconnecting_permission">O controle voltou. Permita o acesso para o app conferir a nova versão.</string>
+    <string name="completed_title">Controle atualizado</string>
+    <string name="completed_text">O %1$s está na versão %2$s. Você já pode tirar o cabo.</string>
+    <string name="previous_version">Versão anterior</string>
+    <string name="current_version">Versão atual</string>
+    <string name="finish">Concluir</string>
+    <string name="error_title">Não foi possível concluir a atualização</string>
+    <string name="error_stage">Etapa</string>
+    <string name="error_code">Código</string>
+    <string name="back_home">Voltar ao início</string>
+    <string name="error_not_ready">As condições mudaram antes do início. Nada foi gravado no controle.</string>
+    <string name="error_firmware">O arquivo de firmware não está disponível. Nada foi gravado no controle.</string>
+    <string name="error_communication">A comunicação com o controle falhou. Confira o cabo, conecte de novo e tente outra vez.</string>
+    <string name="error_rejected">O controle recusou a atualização. Conecte de novo e tente outra vez. Se repetir, informe o código ao suporte.</string>
+    <string name="error_timeout">O controle parou de responder. Tire o cabo, conecte de novo e tente outra vez.</string>
+    <string name="error_reconnect">O controle não voltou a tempo. Aperte o botão PS com o cabo conectado e confira a versão no início.</string>
+    <string name="error_version">O controle voltou com a mesma versão. Tente outra vez.</string>
+    <string name="error_unexpected">Ocorreu um erro inesperado. Conecte o controle de novo e confira a versão.</string>
+    <string name="stage_name_prepare">Preparação</string>
+    <string name="stage_name_start">Início</string>
+    <string name="stage_name_write">Gravação</string>
+    <string name="stage_name_verify">Verificação</string>
+    <string name="stage_name_finalize">Finalização</string>
+    <string name="stage_name_reconnect">Reconexão</string>
+</resources>

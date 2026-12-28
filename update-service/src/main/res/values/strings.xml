@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="update_channel_name">Atualização do controle</string>
+    <string name="update_notification_title">Atualizando o controle</string>
+    <string name="update_notification_text">Não desconecte o cabo USB.</string>
+    <string name="update_notification_reconnecting">Aguardando o controle reconectar</string>
+</resources>
