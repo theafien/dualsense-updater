@@ -9,9 +9,7 @@ import dev.dualsense.update.app.platform.GamepadEventSource
 import dev.dualsense.update.app.platform.NetworkDownloadPolicy
 import dev.dualsense.update.app.platform.SettingsStore
 import dev.dualsense.update.bt.BluetoothController
-import dev.dualsense.update.bt.SystemLight
 import dev.dualsense.update.domain.port.FirmwareRepository
-import dev.dualsense.update.domain.port.LightTester
 import dev.dualsense.update.domain.port.PhoneBattery
 import dev.dualsense.update.domain.port.UpdateJournal
 import dev.dualsense.update.domain.port.WirelessInfoReader
@@ -39,7 +37,6 @@ class AppContainer(context: Context) {
     val usb = UsbControllerManager(context, scope)
     val gamepads = AndroidGamepadMonitor(context)
     val wirelessInfo: WirelessInfoReader = BluetoothController(context)
-    val lightTester: LightTester = SystemLight(context)
     val gamepadEvents = GamepadEventSource()
     val phoneBattery: PhoneBattery = AndroidPhoneBattery(context)
     val journal: UpdateJournal = DataStoreUpdateJournal(context)

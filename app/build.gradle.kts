@@ -14,8 +14,8 @@ android {
         applicationId = "dev.dualsense.update"
         minSdk = 31
         targetSdk = 36
-        versionCode = 10
-        versionName = "0.3.0"
+        versionCode = 11
+        versionName = "0.3.1"
         buildConfigField(
             "boolean", "FLASH_ENABLED",
             providers.gradleProperty("dualsense.flashEnabled").getOrElse("false").toBooleanStrict().toString(),

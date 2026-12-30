@@ -120,13 +120,9 @@ fun AppNavigation(container: AppContainer) {
             )
         }
         if (BuildConfig.DEBUG) composable(Routes.DIAGNOSTICS) {
-            val diagnostics = container.viewModel { DiagnosticsViewModel(lightTester, usb) }
-            val light by diagnostics.light.collectAsStateWithLifecycle()
+            val diagnostics = container.viewModel { DiagnosticsViewModel(usb) }
             val dataChannel by diagnostics.dataChannel.collectAsStateWithLifecycle()
-            DiagnosticsScreen(
-                homeState, light, dataChannel, diagnostics::testLight, diagnostics::readByDataChannel,
-                onBack = { navigation.popBackStack() },
-            )
+            DiagnosticsScreen(homeState, dataChannel, diagnostics::readByDataChannel) { navigation.popBackStack() }
         }
         composable(Routes.PREPARE) {
             val prepare = container.viewModel {

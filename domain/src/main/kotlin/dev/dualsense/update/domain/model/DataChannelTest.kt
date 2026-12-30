@@ -1,6 +1,6 @@
 package dev.dualsense.update.domain.model
 
-/** Tentativa de ler a versão pelo canal de dados, o mesmo que muda a luz. */
+/** Tentativa de ler a versão pelo canal de dados. */
 sealed interface DataChannelTest {
     data object Running : DataChannelTest
 

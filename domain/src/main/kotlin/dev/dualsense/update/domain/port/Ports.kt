@@ -7,7 +7,6 @@ import dev.dualsense.update.domain.model.ControllerSeries
 import dev.dualsense.update.domain.model.DataChannelTest
 import dev.dualsense.update.domain.model.FirmwareImage
 import dev.dualsense.update.domain.model.FirmwareVersion
-import dev.dualsense.update.domain.model.LightTest
 import dev.dualsense.update.domain.model.UpdateStage
 import dev.dualsense.update.domain.model.WirelessController
 import dev.dualsense.update.domain.model.WirelessReading
@@ -55,11 +54,6 @@ interface WirelessControllerMonitor {
 /** A gravação de firmware continua exclusiva do USB. */
 fun interface WirelessInfoReader {
     suspend fun read(model: ControllerModel): WirelessReading
-}
-
-/** Muda a cor da luz do controle ligado por Bluetooth. */
-fun interface LightTester {
-    suspend fun run(model: ControllerModel): LightTest
 }
 
 /** Pede a versão pelo canal de dados e escuta a resposta. Não grava nada. */

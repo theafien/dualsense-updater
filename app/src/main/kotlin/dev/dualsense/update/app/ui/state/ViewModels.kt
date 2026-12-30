@@ -10,15 +10,12 @@ import dev.dualsense.update.domain.model.ControllerInfo
 import dev.dualsense.update.domain.model.ControllerInput
 import dev.dualsense.update.domain.model.DataChannelTest
 import dev.dualsense.update.domain.model.FirmwareAvailability
-import dev.dualsense.update.domain.model.ControllerModel
-import dev.dualsense.update.domain.model.LightTest
 import dev.dualsense.update.domain.model.UpdateBlocker
 import dev.dualsense.update.domain.model.WirelessController
 import dev.dualsense.update.domain.model.WirelessReading
 import dev.dualsense.update.domain.port.ControllerInputSource
 import dev.dualsense.update.domain.port.ControllerMonitor
 import dev.dualsense.update.domain.port.DataChannelReader
-import dev.dualsense.update.domain.port.LightTester
 import dev.dualsense.update.domain.port.PhoneBattery
 import dev.dualsense.update.domain.port.UpdateJournal
 import dev.dualsense.update.domain.port.WirelessControllerMonitor
@@ -176,23 +173,11 @@ class TestViewModel(
 }
 
 /** Testes de desenvolvimento, que só existem na versão debug. */
-class DiagnosticsViewModel(
-    private val lightTester: LightTester,
-    private val dataChannelReader: DataChannelReader,
-) : ViewModel() {
-    private val lightTest = MutableStateFlow<LightTest?>(null)
+class DiagnosticsViewModel(private val dataChannelReader: DataChannelReader) : ViewModel() {
+    private val dataChannelTest = MutableStateFlow<DataChannelTest?>(null)
 
     /** `null` antes do primeiro teste. */
-    val light: StateFlow<LightTest?> = lightTest
-
-    private val dataChannelTest = MutableStateFlow<DataChannelTest?>(null)
     val dataChannel: StateFlow<DataChannelTest?> = dataChannelTest
-
-    fun testLight(model: ControllerModel) {
-        if (lightTest.value == LightTest.Running) return
-        lightTest.value = LightTest.Running
-        viewModelScope.launch { lightTest.value = lightTester.run(model) }
-    }
 
     fun readByDataChannel() {
         if (dataChannelTest.value == DataChannelTest.Running) return

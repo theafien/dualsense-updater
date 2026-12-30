@@ -118,18 +118,12 @@
     <string name="none">Nenhum</string>
 
     <!-- Testes de desenvolvimento, só na versão debug -->
-    <string name="diagnostics_title">Testes de luz e leitura</string>
-    <string name="light_title">Luz por Bluetooth</string>
-    <string name="light_text">Olhe para a luz do controle e toque no botão. O Android deve mostrar vermelho, verde e roxo, 2 segundos cada.</string>
-    <string name="light_button">Testar a luz</string>
-    <string name="light_running">Testando, olhe para a luz</string>
-    <string name="light_needs_bluetooth">Conecte o controle por Bluetooth e tire o cabo USB.</string>
-    <string name="light_unavailable">O Android não oferece a luz deste controle.</string>
-    <string name="light_sent">Cores enviadas. A luz pode ficar apagada até o controle reconectar.</string>
+    <string name="diagnostics_title">Testes de leitura</string>
 
     <!-- Versão pelo canal de dados -->
+    <string name="diagnostics_needs_usb">Conecte o controle pelo cabo USB.</string>
     <string name="data_title">Versão pelo canal de dados</string>
-    <string name="data_text">O app pede a versão pelo mesmo canal que muda a luz e escuta por uns 2 segundos. Nada é gravado.</string>
+    <string name="data_text">O app pede a versão pelo canal de dados e escuta por uns 2 segundos. Nada é gravado.</string>
     <string name="data_button">Tentar ler a versão</string>
     <string name="data_running">Escutando o controle</string>
     <string name="data_control">Canal de controle</string>

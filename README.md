@@ -31,7 +31,7 @@ Depois, gere uma versão de teste com a gravação liberada:
 | `protocol` | Dados | Reports HID, CRC, gravação e códigos de erro |
 | `firmware` | Dados | `info.json`, download, cache e validação do `.bin` |
 | `transport-usb` | Plataforma | USB Host, permissão, conexão e reconexão |
-| `transport-bt` | Plataforma | Leitura da versão por Bluetooth, quando o Android libera a função oculta, e teste da luz. Não envia firmware |
+| `transport-bt` | Plataforma | Leitura da versão por Bluetooth, quando o Android libera a função oculta. Não envia firmware |
 | `update-service` | Plataforma | Serviço em primeiro plano e estado da atualização |
 | `app` | Apresentação | Telas, navegação, ajustes e montagem das dependências (`AppContainer`) |
 
@@ -102,16 +102,12 @@ Ao terminar, desative a **Depuração sem fio**.
 
 ### Testes de desenvolvimento
 
-**Ajustes > Testes de luz e leitura** só existe na versão debug. A release não tem a opção nem o código dos testes.
+**Ajustes > Testes de leitura** só existe na versão debug. A release não tem a opção nem o código dos testes.
 
-- **Luz por Bluetooth:** mostra vermelho, verde e roxo pela API pública `LightsManager`, sem Termux. Precisa do cabo
-  desligado: no USB o app toma o controle do Android, que deixa de oferecer a luz.
 - **Versão pelo canal de dados:** aparece com o cabo ligado. Pede o report `0x20` pelo endpoint de interrupção e escuta
   por uns 2 segundos. O HID não prevê leitura por esse canal, então o esperado é chegar só o report de botões (`0x01`).
 
-A luz vai pelo canal de dados e o firmware usa feature reports, que vão pelo de controle, então ela não diz se a
-gravação funcionaria. Nos testes de 2026-12-28, o controle ignorou a cor enviada pelo canal de controle, no USB e no
-Bluetooth. Não use `BluetoothHidHost.sendData`: no Android 16 ele derruba o serviço de Bluetooth.
+Não use `BluetoothHidHost.sendData`: no Android 16 ele derruba o serviço de Bluetooth.
 
 Funções ocultas podem mudar a cada versão do Android e são um risco de recusa na Play Store. Para uma versão
 pública, avalie tirar o módulo `transport-bt`.
